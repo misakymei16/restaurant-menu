@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant name</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-left">
+            <img id="header-img" src="https://i.imgur.com/CT66Ly5.png" width="6%">
+            <h1>Burguer Point</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#menu">
+                        <h2>Menu</h2>
+                    </a></li>
+                <li><a href="#order-form">
+                        <h2>Place Your Order</h2>
+                    </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2 id="menu">Menu</h2>
+
+            <section class="menu-section">
+
+                <article class="menu-item">
+                    <h3>Hamburger</h3>
+                    <img src="https://i.imgur.com/keQNZXH.png" width="40%" alt="Hamburger">
+                    <p>Delicious beef burger with lettuce, tomato, and special sauce. <span class="price">$12.99</span></p>
+                </article>
+
+                <article class="menu-item">
+                    <h3>French Fries</h3>
+                    <img src="https://i.imgur.com/t5TZ6ih.png" width="40%" alt="French Fries">
+                    <p>Crispy golden fries served hot and fresh. <span class="price">$6.99</span></p>
+                </article>
+
+                <article class="menu-item">
+                    <h3>Soda</h3>
+                    <img src="https://i.imgur.com/y9js7sf.png" width="40%" alt="Soda">
+                    <p>Refreshing soft drink available in multiple flavors. <span class="price">$3.99</span></p>
+                </article>
+            </section>
+        </section>
+
+        <section id="order-form">
+            <h2>Place Your Order</h2>
+            <form>
+                <div class="form-section">
+                    <h3>Main Items</h3>
+                    <div>
+                        <label for="hamburger">Hamburger:</label>
+                        <input type="number" id="hamburger" name="hamburger" min="0" value="0">
+                    </div>
+                    <div>
+                        <label for="fries">French Fries:</label>
+                        <input type="number" id="fries" name="fries" min="0" value="0">
+                    </div>
+                    <div>
+                        <label for="soda">Soda:</label>
+                        <input type="number" id="soda" name="soda" min="0" value="0">
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Soda Flavors</h3>
+                    <div>
+                        <input type="radio" id="cola" name="soda-flavor" value="cola">
+                        <label for="cola">Cola</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="sprite" name="soda-flavor" value="sprite">
+                        <label for="sprite">Sprite</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="orange" name="soda-flavor" value="orange">
+                        <label for="orange">Orange</label>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Extras</h3>
+                    <div>
+                        <input type="checkbox" id="cheese" name="extras" value="cheese">
+                        <label for="cheese">Extra Cheese (+$1.50)</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="bacon" name="extras" value="bacon">
+                        <label for="bacon">Extra Bacon (+$2.00)</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="onions" name="extras" value="onions">
+                        <label for="onions">Extra Onions (+$0.50)</label>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <label for="special-request">Special Requests:</label><br>
+                    <textarea id="special-request" name="special-request" rows="4" cols="40" placeholder="Any special instructions for your order..."></textarea>
+                </div>
+
+                <div>
+                    <input type="submit" value="Go To Checkout">
+                </div>
+            </form>
+        </section>
+
+        <footer>
+            <p>&copy; 2024 Burguer Point. Made with love by @MisakyMei.</p>
+            <address>
+                Contato: <a href="mailto:doublenat96@gmail.com">doublenat96@gmail.com</a>
+            </address>
+        </footer>
+    </main>
+</body>
+
+</html>

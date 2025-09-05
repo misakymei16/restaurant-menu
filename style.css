@@ -1,0 +1,119 @@
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 1rem 2rem;
+  justify-content: space-between;
+  background-color: rgb(145, 36, 36);
+}
+
+header img,
+header h1 {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+header nav ul {
+  display: flex;
+  gap: 2rem;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.menu-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+}
+
+input[type="number"] {
+  width: 50px;
+  margin-left: 1rem;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  margin-left: 1rem;
+}
+
+#menu {
+  padding-left: 2rem;
+  margin: 2rem 0;
+}
+
+#order-form h2 {
+  padding-left: 2rem;
+}
+
+body {
+  background-color: blanchedalmond;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+form {
+  max-width: 600px;
+  padding: 2rem;
+}
+
+form div {
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+textarea {
+  width: 300px;
+  height: 80px;
+  resize: none;
+  margin-top: 0.5rem;
+}
+
+footer {
+  background-color: rgb(145, 36, 36);
+  text-align: center;
+  padding: 2rem;
+  color: white;
+}
+
+.menu-item {
+  text-align: center;
+  padding: 1rem;
+  border-radius: 8px;
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.price {
+  font-style: italic;
+  font-weight: bold;
+  color: rgb(145, 36, 36);
+}
+
+.form-section {
+  margin-bottom: 2rem;
+}
+
+.extras {
+  margin-left: 2rem;
+}
+
+.menu-section {
+  padding-top: 0;
+}
+
